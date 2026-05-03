@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Pellam Garu 💖</title>
+    <style>
+        :root {
+            --baby-pink: #fce4ec;
+            --pink: #f8bbd0;
+            --deep-pink: #ec407a;
+            --rose: #e91e63;
+            --soft-pink: #fce4ec;
+            --blush: #f8bbd0;
+            --hot-pink: #ff4081;
+            --golden: #ffb300;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 25%, #fce4ec 50%, #fcd5e0 75%, #fce4ec 100%);
+            background-size: 400% 400%;
+            animation: bgShift 12s ease infinite;
+            font-family: 'Segoe UI', 'Noto Sans Telugu', 'Poppins', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            cursor: default;
+            position: relative;
+        }
+
+        @keyframes bgShift {
+            0%,
+            100% {
+                background-position: 0% 50%;
+            }
+            25% {
+                background-position: 100% 0%;
+            }
+            50% {
+                background-position: 100% 100%;
+            }
+            75% {
+                background-position: 0% 100%;
+            }
+        }
+
+        /* Sprinkles & floating emojis container */
+        .sprinkles-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .sprinkle {
+            position: absolute;
+            animation: sprinkleFall linear infinite;
+            opacity: 0.7;
+            font-size: 1.2rem;
+        }
+
+        @keyframes sprinkleFall {
+            0% {
+                transform: translateY(-120px) rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            5% {
+                opacity: 0.9;
+            }
+            15% {
+                transform: translateY(8vh) rotate(90deg) scale(1.1);
+                opacity: 0.85;
+            }
+            30% {
+                transform: translateY(22vh) rotate(200deg) scale(0.8);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translateY(45vh) rotate(320deg) scale(1);
+                opacity: 0.75;
+            }
+            70% {
+                transform: translateY(68vh) rotate(400deg) scale(0.7);
+                opacity: 0.55;
+            }
+            85% {
+                transform: translateY(88vh) rotate(520deg) scale(0.9);
+                opacity: 0.4;
+            }
+            95% {
+                transform: translateY(102vh) rotate(600deg) scale(0.3);
+                opacity: 0.1;
+            }
+            100% {
+                transform: translateY(115vh) rotate(720deg) scale(0);
+                opacity: 0;
+            }
+        }
+
+        .floating-emoji {
+            position: absolute;
+            animation: floatUpDown ease-in-out infinite;
+            font-size: 2rem;
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        @keyframes floatUpDown {
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.35;
+            }
+            25% {
+                transform: translateY(-30px) rotate(15deg);
+                opacity: 0.6;
+            }
+            50% {
+                transform: translateY(-10px) rotate(-10deg);
+                opacity: 0.45;
+            }
+            75% {
+                transform: translateY(-40px) rotate(5deg);
+                opacity: 0.55;
+            }
+        }
+
+        @keyframes floatUpDownSlow {
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.3;
+            }
+            30% {
+                transform: translateY(-25px) rotate(20deg);
+                opacity: 0.55;
+            }
+            60% {
+                transform: translateY(-50px) rotate(-15deg);
+                opacity: 0.4;
+            }
+            80% {
+                transform: translateY(-20px) rotate(8deg);
+                opacity: 0.5;
+            }
+        }
+
+        /* Main card */
+        .main-container {
+            position: relative;
+            z-index: 1;
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 2.5rem 2rem 2rem;
+            box-shadow: 0 20px 60px rgba(233, 30, 99, 0.2), 0 8px 25px rgba(255, 64, 129, 0.15),
+                inset 0 2px 0 rgba(255, 255, 255, 0.8);
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            text-align: center;
+            max-width: 650px;
+            width: 90%;
+            transition: all 0.5s ease;
+        }
+
+        .main-container:hover {
+            box-shadow: 0 25px 70px rgba(233, 30, 99, 0.28), 0 10px 30px rgba(255, 64, 129, 0.2),
+                inset 0 2px 0 rgba(255, 255, 255, 0.9);
+        }
+
+        .title {
+            font-size: 1.1rem;
+            color: #e91e63;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+            font-weight: 600;
+            animation: gentlePulse 3s ease-in-out infinite;
+        }
+
+        @keyframes gentlePulse {
+            0%,
+            100% {
+                opacity: 0.7;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #c2185b;
+            margin-bottom: 2rem;
+            font-weight: 700;
+            font-family: 'Noto Sans Telugu', 'Poppins', sans-serif;
+        }
+
+        .emoji-buttons-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 1.8rem;
+            position: relative;
+        }
+
+        .emoji-btn {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 3px solid rgba(233, 30, 99, 0.3);
+            background: linear-gradient(145deg, #ffffff, #fce4ec);
+            font-size: 2rem;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            box-shadow: 0 8px 20px rgba(233, 30, 99, 0.18), 0 4px 8px rgba(0, 0, 0, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: btnFloat 4s ease-in-out infinite;
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .emoji-btn:nth-child(1) {
+            animation-delay: 0s;
+        }
+        .emoji-btn:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+        .emoji-btn:nth-child(3) {
+            animation-delay: 0.8s;
+        }
+        .emoji-btn:nth-child(4) {
+            animation-delay: 1.2s;
+        }
+        .emoji-btn:nth-child(5) {
+            animation-delay: 1.6s;
+        }
+
+        @keyframes btnFloat {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            25% {
+                transform: translateY(-10px);
+            }
+            50% {
+                transform: translateY(-3px);
+            }
+            75% {
+                transform: translateY(-14px);
+            }
+        }
+
+        .emoji-btn:hover {
+            transform: scale(1.18) translateY(-8px);
+            border-color: #ec407a;
+            box-shadow: 0 16px 35px rgba(233, 30, 99, 0.35), 0 6px 12px rgba(0, 0, 0, 0.1);
+            background: linear-gradient(145deg, #fff5f7, #fce4ec);
+            animation-play-state: paused;
+        }
+        .emoji-btn:active {
+            transform: scale(0.9);
+            transition: all 0.15s ease;
+            box-shadow: 0 4px 10px rgba(233, 30, 99, 0.3);
+        }
+
+        .emoji-btn.revealed {
+            background: linear-gradient(145deg, #fce4ec, #f8bbd0) !important;
+            border-color: #e91e63 !important;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.4), 0 0 0 8px rgba(233, 30, 99, 0.08) !important;
+            animation: revealedGlow 2s ease-in-out infinite !important;
+            cursor: default;
+        }
+        .emoji-btn.revealed:hover {
+            transform: scale(1.05) translateY(-4px);
+        }
+
+        @keyframes revealedGlow {
+            0%,
+            100% {
+                box-shadow: 0 10px 30px rgba(233, 30, 99, 0.4), 0 0 0 8px rgba(233, 30, 99, 0.08);
+            }
+            50% {
+                box-shadow: 0 10px 35px rgba(233, 30, 99, 0.6), 0 0 0 18px rgba(233, 30, 99, 0.03);
+            }
+        }
+
+        .emoji-btn .check-mark {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            font-size: 1.1rem;
+            background: #fff;
+            border-radius: 50%;
+            width: 26px;
+            height: 26px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+            opacity: 0;
+            transform: scale(0);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .emoji-btn.revealed .check-mark {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Quote popup */
+        .quote-popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .quote-popup.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        .quote-popup .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+        .quote-card {
+            position: relative;
+            background: #fff;
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            max-width: 450px;
+            width: 85%;
+            text-align: center;
+            box-shadow: 0 30px 70px rgba(233, 30, 99, 0.3);
+            animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 3px solid #f8bbd0;
+            z-index: 101;
+        }
+        @keyframes popIn {
+            0% {
+                transform: scale(0.5) translateY(40px);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
+        }
+        .quote-card .quote-emoji {
+            font-size: 4rem;
+            animation: bounceEmoji 0.7s ease infinite alternate;
+        }
+        @keyframes bounceEmoji {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(-20px);
+            }
+        }
+        .quote-card .quote-text {
+            font-size: 1.5rem;
+            color: #c2185b;
+            font-family: 'Noto Sans Telugu', 'Poppins', sans-serif;
+            font-weight: 600;
+            margin: 1rem 0;
+            line-height: 1.7;
+        }
+        .quote-card .close-btn {
+            margin-top: 1.2rem;
+            padding: 0.7rem 2.2rem;
+            border-radius: 50px;
+            border: none;
+            background: linear-gradient(135deg, #ec407a, #e91e63);
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(233, 30, 99, 0.35);
+            -webkit-tap-highlight-color: transparent;
+        }
+        .quote-card .close-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 35px rgba(233, 30, 99, 0.45);
+            background: linear-gradient(135deg, #e91e63, #c2185b);
+        }
+
+        /* Big Heart Button */
+        .big-heart-container {
+            margin-top: 1.5rem;
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            opacity: 0;
+            transform: scale(0);
+            pointer-events: none;
+            height: 0;
+            overflow: visible;
+        }
+        .big-heart-container.visible {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: all;
+            height: auto;
+            animation: heartAppear 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        @keyframes heartAppear {
+            0% {
+                transform: scale(0) rotate(-30deg);
+                opacity: 0;
+            }
+            40% {
+                transform: scale(1.3) rotate(8deg);
+                opacity: 1;
+            }
+            70% {
+                transform: scale(0.85) rotate(-3deg);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+
+        .big-heart-btn {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid #e91e63;
+            background: linear-gradient(145deg, #fff0f3, #fce4ec, #f8bbd0);
+            font-size: 2.8rem;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 20px 50px rgba(233, 30, 99, 0.35), 0 0 0 15px rgba(233, 30, 99, 0.06),
+                0 0 0 35px rgba(233, 30, 99, 0.03);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: bigHeartPulse 2s ease-in-out infinite;
+            position: relative;
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .big-heart-btn .all-emojis {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3px;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.3rem;
+            max-width: 80px;
+            line-height: 1;
+        }
+        @keyframes bigHeartPulse {
+            0%,
+            100% {
+                box-shadow: 0 20px 50px rgba(233, 30, 99, 0.35), 0 0 0 15px rgba(233, 30, 99, 0.06),
+                    0 0 0 35px rgba(233, 30, 99, 0.03);
+            }
+            50% {
+                box-shadow: 0 20px 60px rgba(233, 30, 99, 0.55), 0 0 0 28px rgba(233, 30, 99, 0.04),
+                    0 0 0 50px rgba(233, 30, 99, 0.02);
+            }
+        }
+        .big-heart-btn:hover {
+            transform: scale(1.12);
+            box-shadow: 0 28px 65px rgba(233, 30, 99, 0.5), 0 0 0 22px rgba(233, 30, 99, 0.08),
+                0 0 0 45px rgba(233, 30, 99, 0.04);
+            animation-play-state: paused;
+        }
+        .big-heart-btn:active {
+            transform: scale(0.92);
+            transition: all 0.2s ease;
+        }
+
+        .big-heart-label {
+            color: #c2185b;
+            font-size: 0.85rem;
+            margin-top: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            animation: gentlePulse 2s ease-in-out infinite;
+        }
+
+        /* Final Heart Shape Reveal */
+        .final-reveal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 200;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.6s ease;
+        }
+        .final-reveal-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        .final-reveal-overlay .final-overlay-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .heart-shape-card {
+            position: relative;
+            z-index: 201;
+            width: 350px;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: heartGrow 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        @keyframes heartGrow {
+            0% {
+                transform: scale(0) rotate(-180deg);
+                opacity: 0;
+            }
+            60% {
+                transform: scale(1.15) rotate(10deg);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+        .heart-shape-svg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 15px 40px rgba(233, 30, 99, 0.5));
+        }
+        .heart-shape-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 2rem;
+            color: #fff;
+            max-width: 220px;
+        }
+        .heart-shape-content .final-text {
+            font-family: 'Noto Sans Telugu', 'Poppins', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            line-height: 1.8;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            animation: textGlow 2s ease-in-out infinite;
+        }
+        @keyframes textGlow {
+            0%,
+            100% {
+                text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 255, 255, 0.3);
+            }
+            50% {
+                text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 40px rgba(255, 255, 255, 0.7),
+                    0 0 70px rgba(255, 100, 150, 0.5);
+            }
+        }
+        .close-final-btn {
+            margin-top: 1rem;
+            padding: 0.6rem 1.8rem;
+            border-radius: 50px;
+            border: 2px solid #fff;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+            -webkit-tap-highlight-color: transparent;
+        }
+        .close-final-btn:hover {
+            background: rgba(255, 255, 255, 0.4);
+            transform: scale(1.05);
+        }
+
+        /* Progress dots */
+        .progress-dots {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .progress-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #f8bbd0;
+            transition: all 0.5s ease;
+        }
+        .progress-dot.filled {
+            background: #e91e63;
+            box-shadow: 0 0 12px rgba(233, 30, 99, 0.6);
+            animation: dotPop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        @keyframes dotPop {
+            0% {
+                transform: scale(0.3);
+            }
+            60% {
+                transform: scale(1.8);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 500px) {
+            .main-container {
+                padding: 1.8rem 1rem 1.5rem;
+                border-radius: 22px;
+            }
+            .emoji-btn {
+                width: 55px;
+                height: 55px;
+                font-size: 1.6rem;
+            }
+            .emoji-buttons-grid {
+                gap: 0.8rem;
+            }
+            .big-heart-btn {
+                width: 100px;
+                height: 100px;
+                font-size: 2rem;
+            }
+            .big-heart-btn .all-emojis {
+                font-size: 1rem;
+                max-width: 60px;
+                gap: 2px;
+            }
+            .heart-shape-card {
+                width: 280px;
+                height: 280px;
+            }
+            .heart-shape-content .final-text {
+                font-size: 1.1rem;
+            }
+            .quote-card .quote-text {
+                font-size: 1.2rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sprinkles & Floating Emojis Layer -->
+    <div class="sprinkles-layer" id="sprinklesLayer"></div>
+
+    <!-- Main Card -->
+    <div class="main-container">
+        <p class="title">✨ నీ కోసం ✨</p>
+        <p class="subtitle">ప్రతి ఎమోజీ వెనుక ఒక ప్రేమ కోట్ దాగి ఉంది 💕</p>
+        <p style="color:#c2185b; font-size:0.85rem; margin-bottom:1rem; opacity:0.8;">
+            అన్ని ఎమోజీలను క్లిక్ చేయండి...
+        </p>
+
+        <!-- Progress dots -->
+        <div class="progress-dots" id="progressDots">
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+        </div>
+
+        <!-- Emoji Buttons -->
+        <div class="emoji-buttons-grid" id="emojiGrid">
+            <button class="emoji-btn" data-index="0" aria-label="Reveal love quote">
+                💖
+                <span class="check-mark">✓</span>
+            </button>
+            <button class="emoji-btn" data-index="1" aria-label="Reveal love quote">
+                💕
+                <span class="check-mark">✓</span>
+            </button>
+            <button class="emoji-btn" data-index="2" aria-label="Reveal love quote">
+                💝
+                <span class="check-mark">✓</span>
+            </button>
+            <button class="emoji-btn" data-index="3" aria-label="Reveal love quote">
+                💗
+                <span class="check-mark">✓</span>
+            </button>
+            <button class="emoji-btn" data-index="4" aria-label="Reveal love quote">
+                💓
+                <span class="check-mark">✓</span>
+            </button>
+        </div>
+
+        <!-- Big Heart Button (hidden until all revealed) -->
+        <div class="big-heart-container" id="bigHeartContainer">
+            <button class="big-heart-btn" id="bigHeartBtn" aria-label="Reveal final surprise">
+                <span class="all-emojis">💖💕💝💗💓</span>
+            </button>
+            <p class="big-heart-label">🌟 ఇక్కడ క్లిక్ చేయండి 🌟</p>
+        </div>
+    </div>
+
+    <!-- Quote Popup -->
+    <div class="quote-popup" id="quotePopup">
+        <div class="overlay"></div>
+        <div class="quote-card">
+            <div class="quote-emoji" id="quoteEmoji">💖</div>
+            <p class="quote-text" id="quoteText"></p>
+            <button class="close-btn" id="closeQuoteBtn">సరే 💕</button>
+        </div>
+    </div>
+
+    <!-- Final Heart Reveal Overlay -->
+    <div class="final-reveal-overlay" id="finalReveal">
+        <div class="final-overlay-bg"></div>
+        <div class="heart-shape-card">
+            <!-- Heart SVG -->
+            <svg class="heart-shape-svg" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="heartGrad" cx="50%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#ff4081"/>
+                        <stop offset="60%" stop-color="#e91e63"/>
+                        <stop offset="100%" stop-color="#ad1457"/>
+                    </radialGradient>
+                    <filter id="heartGlow">
+                        <feGaussianBlur stdDeviation="3" result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <path d="M100,175
+                C40,130 0,90 0,50
+                C0,15 25,-5 50,5
+                C70,12 90,30 100,50
+                C110,30 130,12 150,5
+                C175,-5 200,15 200,50
+                C200,90 160,130 100,175Z"
+                fill="url(#heartGrad)" filter="url(#heartGlow)" stroke="#fff" stroke-width="3"/>
+            </svg>
+            <!-- Text inside heart -->
+            <div class="heart-shape-content">
+                <p class="final-text" id="finalText"></p>
+                <button class="close-final-btn" id="closeFinalBtn">💖 ధన్యవాదాలు 💖</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            // --- Quotes Data (Telugu) ---
+            const quotesData = [
+                { emoji: '💖', text: 'నీతో, ప్రతి క్షణం విలువైన జ్ఞాపకం।' },
+                { emoji: '💕', text: 'నా చీకటి రోజులను ప్రకాశవంతం చేసే నీ ప్రేమ।' },
+                { emoji: '💝', text: 'నీ నవ్వు నా ప్రాణం।' },
+                { emoji: '💗', text: 'నీతో ఉంటే, సమయం తెలియదు।' },
+                { emoji: '💓', text: 'ప్రేమ అంటే నువ్వు, నువ్వు అంటే ప్రేమ।' },
+            ];
+
+            const finalMessage =
+                'Happy Birthday Pellam Garu...... 💖\n\nమనం ఎప్పుడు పెళ్లి చేసుకుందాం? 💍✨';
+
+            // --- State ---
+            const revealedSet = new Set(); // tracks which indices have been revealed
+            const totalQuotes = quotesData.length;
+
+            // --- DOM Elements ---
+            const emojiGrid = document.getElementById('emojiGrid');
+            const emojiBtns = emojiGrid.querySelectorAll('.emoji-btn');
+            const progressDots = document.querySelectorAll('#progressDots .progress-dot');
+            const bigHeartContainer = document.getElementById('bigHeartContainer');
+            const bigHeartBtn = document.getElementById('bigHeartBtn');
+            const quotePopup = document.getElementById('quotePopup');
+            const quoteEmoji = document.getElementById('quoteEmoji');
+            const quoteText = document.getElementById('quoteText');
+            const closeQuoteBtn = document.getElementById('closeQuoteBtn');
+            const finalReveal = document.getElementById('finalReveal');
+            const finalText = document.getElementById('finalText');
+            const closeFinalBtn = document.getElementById('closeFinalBtn');
+            const sprinklesLayer = document.getElementById('sprinklesLayer');
+
+            // --- Create Sprinkles & Floating Emojis ---
+            function createSprinkles() {
+                const sprinkleTypes = [
+                    '✨', '🌸', '💕', '💖', '💗', '💝', '💓', '🎀', '💐', '🌷',
+                    '🩷', '🍬', '🧁', '💫', '⭐', '🌟', '💞', '🫧', '🎂', '💘',
+                    '•', '♥', '♡', '❀', '✿', '❁',
+                ];
+
+                // Falling sprinkles
+                for (let i = 0; i < 55; i++) {
+                    const sprinkle = document.createElement('span');
+                    sprinkle.classList.add('sprinkle');
+                    sprinkle.textContent = sprinkleTypes[Math.floor(Math.random() * sprinkleTypes.length)];
+                    sprinkle.style.left = Math.random() * 100 + '%';
+                    sprinkle.style.fontSize = (Math.random() * 1.6 + 0.6) + 'rem';
+                    sprinkle.style.animationDuration = (Math.random() * 14 + 8) + 's';
+                    sprinkle.style.animationDelay = (Math.random() * 15) + 's';
+                    sprinkle.style.opacity = Math.random() * 0.5 + 0.25;
+                    sprinklesLayer.appendChild(sprinkle);
+                }
+
+                // Floating emojis (slow drift)
+                const floatEmojis = ['💖', '💕', '💝', '💗', '💓', '🌸', '🩷', '💞', '🎀', '💘', '✨'];
+                for (let i = 0; i < 20; i++) {
+                    const floater = document.createElement('span');
+                    floater.classList.add('floating-emoji');
+                    floater.textContent = floatEmojis[Math.floor(Math.random() * floatEmojis.length)];
+                    floater.style.left = Math.random() * 90 + '%';
+                    floater.style.top = Math.random() * 85 + '%';
+                    floater.style.fontSize = (Math.random() * 2.5 + 1.2) + 'rem';
+                    floater.style.animationDuration = (Math.random() * 8 + 6) + 's';
+                    floater.style.animationDelay = (Math.random() * 7) + 's';
+                    floater.style.opacity = Math.random() * 0.35 + 0.15;
+                    sprinklesLayer.appendChild(floater);
+                }
+            }
+
+            // --- Show Quote Popup ---
+            function showQuote(index) {
+                const data = quotesData[index];
+                quoteEmoji.textContent = data.emoji;
+                quoteText.textContent = data.text;
+                quotePopup.classList.add('active');
+                // Re-trigger pop animation on card
+                const card = quotePopup.querySelector('.quote-card');
+                card.style.animation = 'none';
+                card.offsetHeight; // reflow
+                card.style.animation = 'popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            }
+
+            function hideQuote() {
+                quotePopup.classList.remove('active');
+            }
+
+            // --- Reveal a quote via button click ---
+            function revealQuote(index) {
+                if (revealedSet.has(index)) {
+                    // Already revealed — show quote again
+                    showQuote(index);
+                    return;
+                }
+
+                // Mark as revealed
+                revealedSet.add(index);
+                const btn = emojiBtns[index];
+                btn.classList.add('revealed');
+
+                // Update progress dot
+                if (progressDots[index]) {
+                    progressDots[index].classList.add('filled');
+                }
+
+                // Show the quote popup
+                showQuote(index);
+
+                // Check if all revealed
+                if (revealedSet.size === totalQuotes) {
+                    setTimeout(() => {
+                        bigHeartContainer.classList.add('visible');
+                        // Add celebration burst
+                        createCelebrationBurst();
+                    }, 600);
+                }
+
+                // Tiny sparkle burst on button
+                createButtonSparkles(btn);
+            }
+
+            // --- Sparkle burst on button ---
+            function createButtonSparkles(btn) {
+                const rect = btn.getBoundingClientRect();
+                const cx = rect.left + rect.width / 2;
+                const cy = rect.top + rect.height / 2;
+                const sparkleEmojis = ['✨', '💖', '💕', '🌟', '💫'];
+
+                for (let i = 0; i < 10; i++) {
+                    const spark = document.createElement('span');
+                    spark.textContent = sparkleEmojis[Math.floor(Math.random() * sparkleEmojis.length)];
+                    spark.style.cssText = `
+                        position: fixed;
+                        left: ${cx}px;
+                        top: ${cy}px;
+                        font-size: ${Math.random() * 1.4 + 0.8}rem;
+                        pointer-events: none;
+                        z-index: 300;
+                        transition: all ${Math.random() * 0.6 + 0.4}s cubic-bezier(0, 0.8, 0.2, 1);
+                        opacity: 1;
+                    `;
+                    document.body.appendChild(spark);
+
+                    requestAnimationFrame(() => {
+                        spark.style.transform =
+                            `translate(${(Math.random() - 0.5) * 180}px, ${(Math.random() - 0.5) * 180}px) scale(0)`;
+                        spark.style.opacity = '0';
+                    });
+
+                    setTimeout(() => {
+                        spark.remove();
+                    }, 1200);
+                }
+            }
+
+            // --- Celebration burst when all revealed ---
+            function createCelebrationBurst() {
+                const emojis = ['🎉', '💖', '💕', '💝', '💗', '💓', '✨', '🌟', '💫', '🎀', '💐', '🎂', '💞', '🩷',
+                '💘'];
+                for (let i = 0; i < 35; i++) {
+                    const particle = document.createElement('span');
+                    particle.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                    particle.style.cssText = `
+                        position: fixed;
+                        left: 50%;
+                        top: 50%;
+                        font-size: ${Math.random() * 2.5 + 1}rem;
+                        pointer-events: none;
+                        z-index: 250;
+                        transition: all ${Math.random() * 1.2 + 0.8}s cubic-bezier(0, 0.7, 0.3, 1);
+                        opacity: 1;
+                        transform: translate(-50%, -50%);
+                    `;
+                    document.body.appendChild(particle);
+
+                    requestAnimationFrame(() => {
+                        const angle = Math.random() * Math.PI * 2;
+                        const distance = Math.random() * 350 + 100;
+                        particle.style.transform =
+                            `translate(${Math.cos(angle) * distance - 50}px, ${Math.sin(angle) * distance - 50}px) scale(0) rotate(${Math.random() * 720}deg)`;
+                        particle.style.opacity = '0';
+                    });
+
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 2200);
+                }
+            }
+
+            // --- Show Final Heart Reveal ---
+            function showFinalReveal() {
+                finalText.textContent = finalMessage;
+                finalReveal.classList.add('active');
+
+                // Re-trigger animation
+                const heartCard = finalReveal.querySelector('.heart-shape-card');
+                heartCard.style.animation = 'none';
+                heartCard.offsetHeight;
+                heartCard.style.animation = 'heartGrow 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+
+                // Massive celebration
+                createMassiveCelebration();
+            }
+
+            function hideFinalReveal() {
+                finalReveal.classList.remove('active');
+            }
+
+            function createMassiveCelebration() {
+                const allEmojis = ['🎉', '💖', '💕', '💝', '💗', '💓', '✨', '🌟', '💫', '🎀', '💐', '🎂', '💞', '🩷',
+                    '💘', '💍', '💎', '🥂', '🎊', '🌸', '💗', '❣️', '💌'
+                ];
+                for (let i = 0; i < 60; i++) {
+                    const particle = document.createElement('span');
+                    particle.textContent = allEmojis[Math.floor(Math.random() * allEmojis.length)];
+                    particle.style.cssText = `
+                        position: fixed;
+                        left: 50%;
+                        top: 50%;
+                        font-size: ${Math.random() * 3 + 1.2}rem;
+                        pointer-events: none;
+                        z-index: 350;
+                        transition: all ${Math.random() * 1.5 + 1}s cubic-bezier(0, 0.6, 0.2, 1);
+                        opacity: 1;
+                        transform: translate(-50%, -50%);
+                    `;
+                    document.body.appendChild(particle);
+
+                    requestAnimationFrame(() => {
+                        const angle = Math.random() * Math.PI * 2;
+                        const distance = Math.random() * 500 + 150;
+                        particle.style.transform =
+                            `translate(${Math.cos(angle) * distance - 50}px, ${Math.sin(angle) * distance - 50}px) scale(0) rotate(${Math.random() * 900}deg)`;
+                        particle.style.opacity = '0';
+                    });
+
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 2800);
+                }
+            }
+
+            // --- Event Listeners ---
+            emojiBtns.forEach((btn, index) => {
+                btn.addEventListener('click', () => {
+                    revealQuote(index);
+                });
+            });
+
+            closeQuoteBtn.addEventListener('click', hideQuote);
+            quotePopup.querySelector('.overlay').addEventListener('click', hideQuote);
+
+            bigHeartBtn.addEventListener('click', () => {
+                showFinalReveal();
+            });
+
+            closeFinalBtn.addEventListener('click', hideFinalReveal);
+            finalReveal.querySelector('.final-overlay-bg').addEventListener('click', hideFinalReveal);
+
+            // Keyboard support
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (finalReveal.classList.contains('active')) {
+                        hideFinalReveal();
+                    } else if (quotePopup.classList.contains('active')) {
+                        hideQuote();
+                    }
+                }
+            });
+
+            // --- Initialize ---
+            createSprinkles();
+
+            console.log('💖 Happy Birthday Pellam Garu! 💖');
+            console.log('All quotes revealed? The big heart awaits... ✨');
+            console.log('🌷 ప్రేమతో — మీ కోసం ఒక చిన్న గిఫ్ట్ 🌷');
+        })();
+    </script>
+</body>
+</html>
